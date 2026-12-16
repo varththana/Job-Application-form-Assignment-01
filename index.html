@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+</head>
+<body>
+
+<h2>Job Application Form</h2>
+
+<form action="validate.php" method="POST" enctype="multipart/form-data">
+
+    <label>Full Name</label><br>
+    <input type="text" name="fullname" required><br><br>
+
+    <label>Email</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Contact Number</label><br>
+    <input type="tel" name="contact" required><br><br>
+
+    <label>Date of Birth</label><br>
+    <input type="date" name="dob" required><br><br>
+
+    <label>Position Applied For</label><br>
+    <select name="position" required>
+        <option value="">Select Position</option>
+        <option value="Software Developer">Software Developer</option>
+        <option value="Web Designer">Web Designer</option>
+        <option value="Project Manager">Project Manager</option>
+    </select><br><br>
+
+    <label>Upload Resume</label><br>
+    <input type="file" name="resume" accept=".pdf" required><br><br>
+
+    <label>Cover Letter</label><br>
+    <textarea name="coverletter" required></textarea><br><br>
+
+    <label>LinkedIn Profile</label><br>
+    <input type="url" name="linkedin" required><br><br>
+
+    <label>Work Experience (Years)</label><br>
+    <input type="number" name="experience" min="0" required><br><br>
+
+    <label>Skills</label><br>
+    <input type="checkbox" name="skills[]" value="HTML"> HTML
+    <input type="checkbox" name="skills[]" value="CSS"> CSS
+    <input type="checkbox" name="skills[]" value="JavaScript"> JavaScript
+    <input type="checkbox" name="skills[]" value="PHP"> PHP
+    <input type="checkbox" name="skills[]" value="Java"> Java
+
+    <br><br>
+
+    <button type="submit">Apply</button>
+
+</form>
+
+</body>
+</html>
